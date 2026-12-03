@@ -224,6 +224,23 @@
 > *(Intro)* Now for a special highlight of today's workshop! Toshio Mori will execute the winning quantum program by `[Winner Name]` **live on RIKEN's real superconducting quantum computer, "A."** Let's see how the real hardware results compare with the simulator output. Over to you, Toshio!
 > *(After demo)* It's fantastic to see the winning solution run live on real quantum hardware. Another round of applause for `[Winner Name]` and Toshio!
 
+#### A-II実機の結果を紹介する場合の台本例
+
+**投影メモ（読み上げ不要）**
+
+- 事前測定の結果は [発表用HTML](../../work4/qi26-hack/presentation/index.html) を開いて表示する。
+- 2本のバーを説明する前に、同じ回路を2条件で実行した事前測定に切り替える。**Open results JSON** で [読み出し誤り緩和あり](../../work4/qi26-hack/winner/samples/a_ii_1000_pseudo_inverse.json)、**Open comparison JSON** で [緩和なし](../../work4/qi26-hack/winner/samples/a_ii_1000.json) を開く。それぞれ上と下のバーに表示される。
+
+**【日本語】**
+> （事前測定の画面）こちらは、今回の課題のサンプル回路を理研のA-IIで事前に実行した結果です。9回路をそれぞれ1,000回測定し、そのうち5回路で、期待したビット列が最も多く出ました。B3は、今回のA-IIで利用できる量子ビットの接続では回路を配置できなかったため、未実行です。
+> （比較画面に切り替え）続いて、同じ回路を二つの条件で実行した比較例です。上のバーはエラー抑制あり、下のバーはエラー抑制なしです。ここで使っているのは、測定時の読み違いを補正する「読み出し誤り緩和」です。バーが長いほど、期待したビット列の割合が高くなります。たとえば、CXゲートを使わないXORの回路では、補正なしで約45%、補正ありで約84%でした。
+> CXは2量子ビットに作用するゲートで、1量子ビットのゲートより一般にエラー率が高くなります。同じ計算でも、CXを減らせるとゲートの誤りが積み重なる機会が減り、実機で期待どおりの結果が出やすくなります。
+
+**【English】**
+> *(Advance test results)* These are results from sample circuits for this contest that we ran in advance on RIKEN's A-II. We ran nine circuits with 1,000 shots each. In five of the nine circuits, the expected bit string was the most frequent outcome. The B3 circuit could not fit the available qubit connections on A-II, so we could not run it.
+> *(Switch to the comparison)* Here are two runs of the same circuits. The upper bar shows the result with readout error mitigation, which corrects for measurement misreads. The lower bar shows the result without that correction. A longer bar means a larger share of the expected bit string. For example, the XOR circuit uses no CX gates. Its expected outcome accounted for about 45 percent without mitigation and 84 percent with mitigation.
+> CX is a two-qubit gate and generally has a higher error rate than single-qubit gates. Using fewer CX gates for the same computation reduces the opportunities for gate errors to build up and can improve the results on real hardware.
+
 ### 7-4. 講評・表彰（16:45 – 16:55）
 
 **【日本語】**
